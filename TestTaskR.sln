@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestTaskR", "TestTaskR\TestTaskR.csproj", "{12A767D1-6087-4128-8164-7AE893F0C8C3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{12A767D1-6087-4128-8164-7AE893F0C8C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12A767D1-6087-4128-8164-7AE893F0C8C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12A767D1-6087-4128-8164-7AE893F0C8C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12A767D1-6087-4128-8164-7AE893F0C8C3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {535F6277-A436-4636-BEA8-B8AAB3DA290E}
+	EndGlobalSection
+EndGlobal
